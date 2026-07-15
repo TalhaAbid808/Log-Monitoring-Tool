@@ -1,0 +1,5 @@
+INFO User logged in
+WARNING Too many login attempts
+ERROR Database connection failed
+INFO Service started
+FAILED LOGIN admin

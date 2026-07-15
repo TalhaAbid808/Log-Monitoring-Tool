@@ -1,0 +1,3 @@
+WARNING Too many login attempts
+ERROR Database connection failed
+FAILED LOGIN admin
